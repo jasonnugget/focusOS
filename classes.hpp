@@ -79,6 +79,14 @@ public:
     void updateBreakTime(const int& newBreakTime) {
         breakDuration = newBreakTime;
     }
+
+    const int& workDurationTime() const{
+        return workDuration;
+    }
+
+    const int& breakDurationTime() const{
+        return breakDuration;
+    }
 };
 
 
